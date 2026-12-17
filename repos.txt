@@ -1,0 +1,2 @@
+# repositories whose release wheels are listed in the index
+getjacketapp/torch
